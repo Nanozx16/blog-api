@@ -19,3 +19,4 @@
 # Add image URL field to Post
 # Add slug field to Post
 # Add auto-slug generation
+# Add post status (draft/published)
