@@ -23,3 +23,4 @@
 # Add published_at timestamp
 # Add view count
 # Add like endpoint
+# Add input validation with marshmallow
