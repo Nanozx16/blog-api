@@ -16,3 +16,4 @@
 # Add tag model
 # Add post-tag relationship
 # Add filter by tag
+# Add image URL field to Post
