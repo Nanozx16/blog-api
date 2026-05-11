@@ -9,3 +9,4 @@
 # Add JWT authentication
 # Add auth middleware
 # Add Comment model
+# Add GET /posts/<id>/comments route
