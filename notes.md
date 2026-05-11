@@ -2,3 +2,4 @@
 # Add GET /posts/<id> route
 # Add PUT /posts/<id> route
 # Add DELETE /posts/<id> route
+# Add User model
