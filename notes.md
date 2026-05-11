@@ -24,3 +24,4 @@
 # Add view count
 # Add like endpoint
 # Add input validation with marshmallow
+# Add error handlers
