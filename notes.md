@@ -40,3 +40,4 @@
 # Add .gitignore
 # Add Dockerfile
 # Add docker-compose.yml
+# Add environment config
