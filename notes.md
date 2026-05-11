@@ -17,3 +17,4 @@
 # Add post-tag relationship
 # Add filter by tag
 # Add image URL field to Post
+# Add slug field to Post
