@@ -30,3 +30,4 @@
 # Add rate limiting
 # Add CORS support
 # Add request logging
+# Add response caching
