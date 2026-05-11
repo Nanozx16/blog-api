@@ -28,3 +28,4 @@
 # Add 404 handler
 # Add 400 handler
 # Add rate limiting
+# Add CORS support
