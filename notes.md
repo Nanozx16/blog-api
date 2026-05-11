@@ -20,3 +20,4 @@
 # Add slug field to Post
 # Add auto-slug generation
 # Add post status (draft/published)
+# Add published_at timestamp
