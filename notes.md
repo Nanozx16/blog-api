@@ -27,3 +27,4 @@
 # Add error handlers
 # Add 404 handler
 # Add 400 handler
+# Add rate limiting
