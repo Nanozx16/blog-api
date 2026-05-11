@@ -29,3 +29,4 @@
 # Add 400 handler
 # Add rate limiting
 # Add CORS support
+# Add request logging
