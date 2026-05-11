@@ -43,3 +43,4 @@
 # Add environment config
 # Add README API docs
 # Add Postman collection
+# Fix SQL injection vulnerability
