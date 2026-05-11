@@ -26,3 +26,4 @@
 # Add input validation with marshmallow
 # Add error handlers
 # Add 404 handler
+# Add 400 handler
