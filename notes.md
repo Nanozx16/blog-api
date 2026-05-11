@@ -33,3 +33,4 @@
 # Add response caching
 # Add database migrations with Flask-Migrate
 # Add seed data script
+# Add admin endpoints
