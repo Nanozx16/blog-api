@@ -3,3 +3,4 @@
 # Add PUT /posts/<id> route
 # Add DELETE /posts/<id> route
 # Add User model
+# Add author relationship to Post
