@@ -36,3 +36,4 @@
 # Add admin endpoints
 # Add unit tests for Post model
 # Add unit tests for routes
+# Add integration tests
