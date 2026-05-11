@@ -48,3 +48,4 @@
 # Improve query performance
 # Refactor routes into blueprints
 # Add CI workflow
+# Final cleanup and polish
