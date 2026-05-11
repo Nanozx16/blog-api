@@ -10,3 +10,4 @@
 # Add auth middleware
 # Add Comment model
 # Add GET /posts/<id>/comments route
+# Add POST /posts/<id>/comments route
