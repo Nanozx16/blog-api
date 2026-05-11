@@ -25,3 +25,4 @@
 # Add like endpoint
 # Add input validation with marshmallow
 # Add error handlers
+# Add 404 handler
