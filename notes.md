@@ -47,3 +47,4 @@
 # Fix auth token expiry bug
 # Improve query performance
 # Refactor routes into blueprints
+# Add CI workflow
