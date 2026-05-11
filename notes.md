@@ -45,3 +45,4 @@
 # Add Postman collection
 # Fix SQL injection vulnerability
 # Fix auth token expiry bug
+# Improve query performance
