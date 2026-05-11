@@ -31,3 +31,4 @@
 # Add CORS support
 # Add request logging
 # Add response caching
+# Add database migrations with Flask-Migrate
