@@ -34,3 +34,4 @@
 # Add database migrations with Flask-Migrate
 # Add seed data script
 # Add admin endpoints
+# Add unit tests for Post model
