@@ -39,3 +39,4 @@
 # Add integration tests
 # Add .gitignore
 # Add Dockerfile
+# Add docker-compose.yml
