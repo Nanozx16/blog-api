@@ -7,3 +7,4 @@
 # Add POST /users/register route
 # Add POST /users/login route
 # Add JWT authentication
+# Add auth middleware
